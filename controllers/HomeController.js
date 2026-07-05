@@ -1,5 +1,7 @@
 exports.index = (req, res) => {
   res.render("home", {
-    name: "Express",
+    title: "Express",
+    name: "Yasin",
+    lname: "Rabiee",
   });
 };
